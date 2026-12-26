@@ -1,0 +1,7 @@
+﻿variant_id,seed,width,height,foreground_pixels,stroke_components,closed_strokes,open_strokes,multi_hole_strokes,total_holes,center_markers,tiny_fragments
+input,,160,96,2013,14,14,0,0,14,5,0
+r2_v0_baseline,11,240,96,2973,21,11,10,0,11,8,0
+r2_v1_relax_blend,11,240,96,153,4,0,4,0,0,3,0
+r2_v2_spatial_prior,11,240,96,3042,23,10,10,3,17,6,0
+r2_v3_anti_stamp_bilateral,11,240,96,2952,23,10,12,1,12,7,0
+r2_v4_full_synergy,11,240,96,2273,22,6,16,0,6,8,0

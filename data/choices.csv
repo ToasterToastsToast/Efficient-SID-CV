@@ -1,0 +1,10 @@
+﻿case,title,seed,status,input,EfficientSID,A,C
+flower_bed,红花,70398,定稿,flower_bed/input.jpg,flower_bed/s70398/flower_bed_s70398_O_EfficientSID.png,flower_bed/s70398/flower_bed_s70398_A.png,flower_bed/s70398/flower_bed_s70398_C.png
+crabs,螃蟹,7603,定稿,crabs/input.jpg,crabs/s7603/crabs_s7603_O_EfficientSID.png,crabs/s7603/crabs_s7603_A.png,crabs/s7603/crabs_s7603_C.png
+apples,苹果,77112,定稿,apples/input.jpg,apples/s77112/apples_s77112_O_EfficientSID.png,apples/s77112/apples_s77112_A.png,apples/s77112/apples_s77112_C.png
+cherry_jelly,樱桃果冻,59066,定稿,cherry_jelly/input.jpg,cherry_jelly/s59066/cherry_jelly_s59066_O_EfficientSID.png,cherry_jelly/s59066/cherry_jelly_s59066_A.png,cherry_jelly/s59066/cherry_jelly_s59066_C.png
+caterpillar,毛毛虫,89334,定稿,caterpillar/input.jpg,caterpillar/s89334/caterpillar_s89334_O_EfficientSID.png,caterpillar/s89334/caterpillar_s89334_A.png,caterpillar/s89334/caterpillar_s89334_C.png
+bullet_glass,子弹穿玻璃,59188,定稿,bullet_glass/input.jpg,bullet_glass/s59188/bullet_glass_s59188_O_EfficientSID.png,bullet_glass/s59188/bullet_glass_s59188_A.png,bullet_glass/s59188/bullet_glass_s59188_C.png
+carrots,胡萝卜,11,定稿,carrots/input.jpg,carrots/s11/carrots_s11_O_EfficientSID.png,carrots/s11/carrots_s11_A.png,carrots/s11/carrots_s11_C.png
+seedlings,幼苗,59066,定稿,seedlings/input.jpg,seedlings/s59066/seedlings_s59066_O_EfficientSID.png,seedlings/s59066/seedlings_s59066_A.png,seedlings/s59066/seedlings_s59066_C.png
+wind_chimes,风铃,48066,定稿,wind_chimes/input.jpg,wind_chimes/s48066/wind_chimes_s48066_O_EfficientSID.png,wind_chimes/s48066/wind_chimes_s48066_A.png,wind_chimes/s48066/wind_chimes_s48066_C.png

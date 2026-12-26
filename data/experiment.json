@@ -1,0 +1,92 @@
+{
+  "snapshot": "1ea1935621a4e9c0bff44c35ef1a609f8ac1f452b812874cae552556d6c70c41",
+  "gpu": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "seeds": [
+    11,
+    23,
+    64790,
+    52482,
+    7603,
+    35714,
+    47634,
+    6099,
+    16366,
+    70009,
+    59066,
+    17003,
+    79158,
+    88328,
+    48866,
+    96277,
+    55424,
+    99719,
+    29875,
+    41231,
+    70398,
+    89334,
+    54153,
+    99563,
+    77112,
+    14842,
+    66691,
+    43559,
+    59338,
+    24271,
+    59188,
+    48066
+  ],
+  "steps": 15,
+  "min_short_side": {
+    "O": 15,
+    "A": 15,
+    "C": 30
+  },
+  "factor": 1.5,
+  "input_wh": {
+    "flower_bed": [
+      128,
+      70
+    ],
+    "crabs": [
+      128,
+      62
+    ],
+    "apples": [
+      128,
+      75
+    ],
+    "cherry_jelly": [
+      126,
+      80
+    ],
+    "caterpillar": [
+      128,
+      59
+    ],
+    "bullet_glass": [
+      128,
+      52
+    ],
+    "carrots": [
+      128,
+      62
+    ],
+    "seedlings": [
+      128,
+      62
+    ],
+    "wind_chimes": [
+      128,
+      62
+    ]
+  },
+  "run_id": "9c3a7e0d80bb5195",
+  "labels": {
+    "O": "Original EfficientSID (O)",
+    "A": "A  |  Fixed 15",
+    "C": "C  |  Fixed 30"
+  },
+  "dtype": "float32",
+  "noise": "O records CUDA states, A and C replay shared scales and steps"
+}

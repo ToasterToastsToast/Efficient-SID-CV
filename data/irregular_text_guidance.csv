@@ -1,0 +1,5 @@
+﻿condition,image_path,width,height,foreground_pixels,stroke_components,closed_strokes,open_strokes,multi_hole_strokes,total_holes,center_markers,tiny_fragments
+input,/content/efficient-SID-code/experiment/pixel_rings/irregular/organic_staggered.png,160,96,2013,14,14,0,0,14,5,0
+no_guidance,/content/efficient-SID-code/outputs/irregular_text_guidance/no_guidance_s11_t30.png,160,96,2013,14,14,0,0,14,5,0
+watercolor,/content/efficient-SID-code/outputs/irregular_text_guidance/watercolor_s11_t30.png,160,96,2463,25,11,12,2,15,135,23
+complete_rings,/content/efficient-SID-code/outputs/irregular_text_guidance/complete_rings_s11_t30.png,160,96,2477,30,14,15,1,17,140,27
