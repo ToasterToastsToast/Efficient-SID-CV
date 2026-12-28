@@ -1,6 +1,6 @@
 # Efficient-SID 单图扩张中的结构保持
 
-[课程报告](report/Efficient-SID_课程项目报告.md) · [答辩 PPT](slides/Efficient-SID_计算机视觉课程答辩.pptx) · [九图实验 Notebook](reproduce/nine_OAC.ipynb) · [全部实验结果](data/Efficient_SID_nine_OAC_288groups_9c3a7e.zip)
+[组内详解](report/Efficient-SID_组内详解.md) · [课程报告](report/Efficient-SID_课程项目报告.md) · [答辩 PPT](slides/Efficient-SID_计算机视觉课程答辩.pptx) · [九图实验 Notebook](reproduce/nine_OAC.ipynb) · [全部实验结果](data/Efficient_SID_nine_OAC_288groups_9c3a7e.zip)
 
 给定一张参考图，怎样在宽度扩大到 1.5 倍时减少主体拉伸、部件错接和局部重复？我们复现了免训练的 Efficient-SID，并比较了两种粗尺度布局策略。对于苹果、螃蟹、幼苗和风铃，可以增加完整个体。对于毛毛虫，可以增加体节。评价时要结合每张图的扩张目标，区分合理增生和结构异常。
 
