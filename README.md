@@ -1,6 +1,8 @@
 # Efficient-SID 单图扩张中的结构保持
 
-[组内详解](report/Efficient-SID_组内详解.md) · [课程报告](report/Efficient-SID_课程项目报告.md) · [答辩 PPT](slides/Efficient-SID_计算机视觉课程答辩.pptx) · [九图实验 Notebook](reproduce/nine_OAC.ipynb) · [全部实验结果](data/Efficient_SID_nine_OAC_288groups_9c3a7e.zip)
+[课程报告 PDF](report/Efficient-SID_课程项目报告.pdf) · [可编辑的 Markdown](report/Efficient-SID_课程项目报告.md) · [组内详解 PDF](report/Efficient-SID_组内详解.pdf) · [组内详解 Markdown](report/Efficient-SID_组内详解.md)
+
+[十分钟动画答辩](slides/Efficient-SID_十分钟动画答辩.pptx) · [讲稿 PDF](slides/Efficient-SID_十分钟动画答辩讲稿.pdf) · [可编辑讲稿](slides/Efficient-SID_十分钟动画答辩讲稿.docx) · [九图实验 Notebook](reproduce/nine_OAC.ipynb) · [全部实验结果](data/Efficient_SID_nine_OAC_288groups_9c3a7e.zip)
 
 给定一张参考图，怎样在宽度扩大到 1.5 倍时减少主体拉伸、部件错接和局部重复？我们复现了免训练的 Efficient-SID，并比较了两种粗尺度布局策略。对于苹果、螃蟹、幼苗和风铃，可以增加完整个体。对于毛毛虫，可以增加体节。评价时要结合每张图的扩张目标，区分合理增生和结构异常。
 
@@ -43,8 +45,26 @@
 python reproduce/summarize.py data/Efficient_SID_nine_OAC_288groups_9c3a7e.zip summary
 ```
 
+## 报告素材索引
+
+[报告插图目录](report/figures)共 19 张图。课程报告使用其中 13 张，其余可用于解释算法和补充实验。图 1 至图 13 的编号以课程报告为准。
+
+| 用途 | 图表和原始记录 |
+|---|---|
+| 从闭式去噪到多尺度生成 | [图 1 整图与图像块](report/figures/sid-denoiser.png) · [图 2 多尺度生成](report/figures/sid-method.png) · [单步流程](report/figures/sid-step.png) · [噪声强度与匹配权重](report/figures/guide_weights.png) |
+| 结构问题与测试输入 | [图 3 项目主页的小丑鱼](report/figures/clownfish.png) · [图 4 本组海报复现](report/figures/poster.png) · [图 5 十三张输入](report/figures/inputs13.png) · [九张主实验输入](src/inputs) |
+| 改进方法 | [图 6 数据路径](report/figures/pipeline.png) · [图 7 逐尺度结果](report/figures/trace.png) · [图 8 三方案对照](report/figures/architecture_comparison.png) · [幼苗的逐列变形](report/figures/guide_warp.png) |
+| 幼苗与风铃 | [图 9 种子 11](report/figures/pair11.png) · [图 10 种子 23](report/figures/pair23.png) |
+| 全量统计 | [图 11 与直接拉伸的差异及跨种子差异](report/figures/mae_comparison.png) · [跨种子差异单图](report/figures/variation.png) · [拉伸对照数据](data/uniform_mae.csv) · [各图各方案统计](data/nine_summary.csv) |
+| 人工选定的同种子展示 | [图 12 前四组](report/figures/final1.png) · [图 13 后五组](report/figures/final2.png) · [九组合图](gallery/comparisons/SID_九图定稿.png) · [单张原图与结果](gallery) · [选图记录](data/choices.csv) |
+| 早期七图实验 | [初测对比](gallery/comparisons/all_7_natural_comparison_s11.png) · [混合方案对比](gallery/comparisons/all_7_hybrid_comparison_s11.png) · [实验记录](data/early.csv) |
+| 补充对照 | [十三组，种子 11](gallery/comparisons/SID_13_s11.png) · [六组，种子 23](gallery/comparisons/SID_6_s23.png) · [各图来源](gallery/comparisons/SID_sources.csv) |
+| 辅助实验 | [像素环](report/figures/ring.png) · [像素环与分辨率开销](report/figures/limits.png) · [分辨率记录](data/resolution.csv) · [轮廓引导](data/contour.csv) · [四图固定层对照](data/anchor4.csv) · [七图回归](data/anchor7.csv) |
+
+早期实验及补充对照来自不同批次。引用时可按来源表核对输入、方案和种子。主实验统计仅使用九图结果包中的 864 张输出，人工选定的九组只用于展示。结果包解压后，每张输入位于对应样本目录下的 `input.jpg`，各个种子目录内有三张生成图及各方案的配置。
+
 ## 过程材料与来源
 
-- [选题 Proposal](slides/Efficient_SID_研究Proposal.pptx) · [模型原理动画讲解](slides/Efficient-SID_模型机理与能力边界_动画讲解.pptx) · [早期对照实验](reproduce/earlier)
+- [早期答辩稿](slides/Efficient-SID_计算机视觉课程答辩.pptx) · [选题 Proposal](slides/Efficient_SID_研究Proposal.pptx) · [模型原理动画讲解](slides/Efficient-SID_模型机理与能力边界_动画讲解.pptx) · [早期对照实验](reproduce/earlier)
 - [源码与输入](src)取自九图 Notebook 内嵌的同一份快照。修改这里的文件不会自动更新 Notebook。
 - 原作由 Qiu、Kutulakos 和 Lindell 提出。参见 [Efficient-SID 项目主页](https://haojunqiu.github.io/efficient-SID/)和[上游代码](https://github.com/haojunqiu/efficient-SID-code)。[原始许可与第三方声明](src/LICENSE)随源码保留。
